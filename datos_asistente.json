@@ -1,0 +1,278 @@
+[
+  {
+    "frase": "hola",
+    "intencion": "saludar"
+  },
+  {
+    "frase": "buenos dias",
+    "intencion": "saludar"
+  },
+  {
+    "frase": "que tal estas",
+    "intencion": "saludar"
+  },
+  {
+    "frase": "hola asistente",
+    "intencion": "saludar"
+  },
+  {
+    "frase": "que hora es",
+    "intencion": "consultar_hora"
+  },
+  {
+    "frase": "dime la hora",
+    "intencion": "consultar_hora"
+  },
+  {
+    "frase": "tienes la hora actual",
+    "intencion": "consultar_hora"
+  },
+  {
+    "frase": "enciende la linterna",
+    "intencion": "linterna_on"
+  },
+  {
+    "frase": "prende el flash",
+    "intencion": "linterna_on"
+  },
+  {
+    "frase": "activa la luz",
+    "intencion": "linterna_on"
+  },
+  {
+    "frase": "apaga la linterna",
+    "intencion": "linterna_off"
+  },
+  {
+    "frase": "quita el flash",
+    "intencion": "linterna_off"
+  },
+  {
+    "frase": "desactiva la luz",
+    "intencion": "linterna_off"
+  },
+  {
+    "frase": "cuanta bateria tengo",
+    "intencion": "ver_bateria"
+  },
+  {
+    "frase": "nivel de carga",
+    "intencion": "ver_bateria"
+  },
+  {
+    "frase": "estado de la bateria",
+    "intencion": "ver_bateria"
+  },
+  {
+    "frase": "abre whatsapp",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "inicia youtube",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "abre la camara",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "pon una alarma",
+    "intencion": "alarma"
+  },
+  {
+    "frase": "despiertame temprano",
+    "intencion": "alarma"
+  },
+  {
+    "frase": "abrir google",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "prender linterna",
+    "intencion": "linterna_on"
+  },
+  {
+    "frase": "abre",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "abrir",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "inicia",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "ejecuta",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "pon",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "abre facebook",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "abre instagram",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "pon tiktok",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "abre telegram",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "inicia spotify",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "abre chrome",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "abre ajustes",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "abre configuracion",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "abre la calculadora",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "pon play store",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "busca en google",
+    "intencion": "buscar_web"
+  },
+  {
+    "frase": "buscar",
+    "intencion": "buscar_web"
+  },
+  {
+    "frase": "investiga sobre",
+    "intencion": "buscar_web"
+  },
+  {
+    "frase": "busca videos en youtube",
+    "intencion": "buscar_web"
+  },
+  {
+    "frase": "pon en youtube",
+    "intencion": "buscar_web"
+  },
+  {
+    "frase": "anota",
+    "intencion": "guardar_nota"
+  },
+  {
+    "frase": "guarda una nota",
+    "intencion": "guardar_nota"
+  },
+  {
+    "frase": "apunta esto",
+    "intencion": "guardar_nota"
+  },
+  {
+    "frase": "lee mis notas",
+    "intencion": "leer_notas"
+  },
+  {
+    "frase": "que tengo anotado",
+    "intencion": "leer_notas"
+  },
+  {
+    "frase": "revisa mis apuntes",
+    "intencion": "leer_notas"
+  },
+  {
+    "frase": "borra mis notas",
+    "intencion": "borrar_notas"
+  },
+  {
+    "frase": "elimina los apuntes",
+    "intencion": "borrar_notas"
+  },
+  {
+    "frase": "que dia es hoy",
+    "intencion": "consultar_fecha"
+  },
+  {
+    "frase": "cual es la fecha",
+    "intencion": "consultar_fecha"
+  },
+  {
+    "frase": "a cuanto estamos hoy",
+    "intencion": "consultar_fecha"
+  },
+  {
+    "frase": "por favor que hora es",
+    "intencion": "consultar_hora"
+  },
+  {
+    "frase": "puedes pon una alarma",
+    "intencion": "alarma"
+  },
+  {
+    "frase": "oye inicia youtube",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "liria despiertame temprano",
+    "intencion": "alarma"
+  },
+  {
+    "frase": "puedes nivel de carga",
+    "intencion": "ver_bateria"
+  },
+  {
+    "frase": "por favor activa la luz",
+    "intencion": "linterna_on"
+  },
+  {
+    "frase": "por favor pon tiktok",
+    "intencion": "abrir_app"
+  },
+  {
+    "frase": "oye que dia es hoy",
+    "intencion": "consultar_fecha"
+  },
+  {
+    "frase": "liria tienes la hora actual",
+    "intencion": "consultar_hora"
+  },
+  {
+    "frase": "puedes hola asistente",
+    "intencion": "saludar"
+  },
+  {
+    "frase": "liria puedes nivel de carga",
+    "intencion": "ver_bateria"
+  },
+  {
+    "frase": "por favor liria tienes la hora actual",
+    "intencion": "consultar_hora"
+  },
+  {
+    "frase": "por favor busca en google",
+    "intencion": "buscar_web"
+  },
+  {
+    "frase": "que sabes sobre historia y geografía de ciudad guayana venezuela",
+    "intencion": "buscar_web"
+  },
+  {
+    "frase": "explicame historia y geografía de ciudad guayana venezuela",
+    "intencion": "buscar_web"
+  }
+]
